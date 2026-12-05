@@ -13,7 +13,7 @@ Making FPV technical knowledge accessible to Arabic-speaking pilots through open
 
 ## 🟦 Betaflight Configurator
 
-<!-- PRS:betaflight/betaflight-configurator:START -->
+<!-- PRS:betaflight/betaflight-app:START -->
 | PR | Change | Status |
 | --- | --- | --- |
 | [#5823](https://github.com/betaflight/betaflight-configurator/pull/5823) | fix: reject saveToEeprom when the FC refuses the EEPROM write | ![](https://img.shields.io/badge/open-2ea44f) |
@@ -30,8 +30,7 @@ Making FPV technical knowledge accessible to Arabic-speaking pilots through open
 | [#5653](https://github.com/betaflight/betaflight-configurator/pull/5653) | Metric / imperial units selector in the Flight Plan tab | ![](https://img.shields.io/badge/merged-8250df) |
 | [#5555](https://github.com/betaflight/betaflight-configurator/pull/5555) | Global settings search across all tabs | ![](https://img.shields.io/badge/merged-8250df) |
 | [#5535](https://github.com/betaflight/betaflight-configurator/pull/5535) | Highlight AUX channel usage in the Receiver tab | ![](https://img.shields.io/badge/merged-8250df) |
-<!-- PRS:betaflight/betaflight-configurator:END -->
-
+<!-- PRS:betaflight/betaflight-app:END -->
 
 ## 🛩️ Betaflight Firmware
 
