@@ -23,7 +23,7 @@ from pathlib import Path
 
 AUTHOR = "GyroGhost"
 REPOS = [
-    "betaflight/betaflight-configurator",
+    "betaflight/betaflight-app,
     "betaflight/betaflight",
     "ExpressLRS/ExpressLRS-Configurator",
     "EdgeTX/edgetx",
