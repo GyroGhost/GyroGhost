@@ -2,6 +2,9 @@
 
 **FPV pilot · Arabic FPV technical educator · Betaflight, ExpressLRS & EdgeTX contributor**
 
+🎓 CS50x Certificate, Harvard University
+
+
 Making FPV technical knowledge accessible to Arabic-speaking pilots through open-source contributions, localization and real-flight testing.
 
 [![Links](https://img.shields.io/badge/gyroghost.github.io-111?style=flat&logo=github&logoColor=white)](https://gyroghost.github.io)
@@ -73,6 +76,13 @@ Making FPV technical knowledge accessible to Arabic-speaking pilots through open
 - [bader-fpv-tools](https://github.com/GyroGhost/bader-fpv-tools)
 - [blackbox-workspaces](https://github.com/GyroGhost/blackbox-workspaces)
 - [gyroghost.github.io](https://github.com/GyroGhost/gyroghost.github.io)
+
+## 🎓 Education
+
+**CS50x: Introduction to Computer Science**, Harvard University (certificate, December 2026)
+
+Final project: **FPV Race Manager**, a web app for organizing FPV drone races: pilots, races, lap times and a leaderboard.
+
 
 ## 🧰 Tools
 
