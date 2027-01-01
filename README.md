@@ -2,7 +2,7 @@
 
 **FPV pilot · Arabic FPV technical educator · Betaflight, ExpressLRS & EdgeTX contributor**
 
-🎓 CS50x Certificate, Harvard University
+🎓 Harvard CS50x · CS50P Certificates
 
 
 Making FPV technical knowledge accessible to Arabic-speaking pilots through open-source contributions, localization and real-flight testing.
@@ -82,6 +82,10 @@ Making FPV technical knowledge accessible to Arabic-speaking pilots through open
 **CS50x: Introduction to Computer Science**, Harvard University (certificate, December 2026)
 
 Final project: **FPV Race Manager**, a web app for organizing FPV drone races: pilots, races, lap times and a leaderboard.
+
+**CS50P: Introduction to Programming with Python**, Harvard University (certificate, January 2027)
+
+Final project: **GG Link Signal Log Analyzer**, a Python tool that reads GG Link signal logs from EdgeTX and finds the flight with the weakest signal.
 
 
 ## 🧰 Tools
